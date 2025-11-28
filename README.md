@@ -75,7 +75,7 @@ Esta seção deve ser preenchida com os links dos prints do seu próprio ambient
 
 *Print mostrando o log de criação das tabelas e a inserção de dados.*
 
-<img width="1100" height="800" alt="imagem log de execução" src="" />
+<img width="1100" height="800" alt="imagem log de execução" src="https://github.com/user-attachments/assets/4f6c7fc9-6b61-472a-a028-533500af8f55" />
 
 ---
 
@@ -83,15 +83,23 @@ Esta seção deve ser preenchida com os links dos prints do seu próprio ambient
 
 *Prints mostrando os resultados (Result Grid) das consultas de análise de dados (especialmente as consultas com `JOIN` e `GROUP BY`).*
 
-<img width="1100" height="389" alt="Imagem Resultados 1" src="" />
+<img width="1100" height="389" alt="Imagem Resultados 1" src="https://github.com/user-attachments/assets/fb84faa2-8ee3-4df6-883e-65a753b9a020" />
 
-<img width="1100" height="389" alt="Imagem Resultados 2" src="" />
+---
 
-<img width="1100" height="389" alt="Imagem Resultados 3" src="" />
+<img width="1100" height="389" alt="Imagem Resultados 2" src="https://github.com/user-attachments/assets/8ab95755-28c6-480c-964a-d54bc16baccd" />
 
-<img width="1100" height="389" alt="Imagem Resultados 4" src="" />
+---
 
-<img width="1100" height="389" alt="Imagem Resultados 5" src="" />
+<img width="1100" height="389" alt="Imagem Resultados 3" src="https://github.com/user-attachments/assets/88361b0d-16a9-4a25-9978-cfd4e699113e" />
+
+---
+
+<img width="1100" height="389" alt="Imagem Resultados 4" src="https://github.com/user-attachments/assets/d07af88a-4aa5-40f1-85f1-67470b66333a" />
+
+---
+
+<img width="1100" height="389" alt="Imagem Resultados 5" src="https://github.com/user-attachments/assets/435c3f50-cae3-4fee-90ef-b2b84332d075" />
 
 ---
 
@@ -99,6 +107,6 @@ Esta seção deve ser preenchida com os links dos prints do seu próprio ambient
 
 *Print mostrando o log de execução dos comandos `UPDATE` e `DELETE`.*
 
-<img width="1100" height="389" alt="Imagem Log execução" src="" />
+<img width="1100" height="900" alt="Imagem Log execução" src="https://github.com/user-attachments/assets/09761f4c-2ed6-4853-9413-76ee11352584" />
 
 ---
